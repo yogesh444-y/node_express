@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Add Show</h2>
+
+<form method="post" action="/admin/add-show">
+
+<select name="movieId">
+<% movies.forEach(m=>{ %>
+<option value="<%=m._id%>"><%=m.title%></option>
+<% }) %>
+</select>
+
+<input name="time" placeholder="time">
+<input name="seats" placeholder="seats">
+
+<button>Add Show</button>
+
+</form>
+
+</body>
+</html>
